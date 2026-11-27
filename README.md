@@ -49,6 +49,7 @@
 - Построены REST API и интерактивный дашборд на React/TypeScript с согласованными показателями, фильтрами и версионируемыми CSV-выгрузками
 
 > 🏆 **2 место из 24 команд** на хакатоне RWB
+[диплом](https://github.com/collhoun/collhoun/blob/main/Малинин_Ярослав_rwb_scan.pdf)
 
 **Стек:** `Python` `SQL` `PostgreSQL` `Docker Compose` `Caddy`
 
